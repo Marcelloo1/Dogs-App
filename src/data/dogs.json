@@ -1,0 +1,143 @@
+
+[
+  {
+    "id": 1,
+    "name": "Labrador retriever",
+    "weight": 30,
+    "price": 4500,
+    "description": "Przyjazny, łagodny i chętny do nauki. Świetny pies rodzinny i towarzysz aktywnych osób."
+  },
+  {
+    "id": 2,
+    "name": "Chihuahua",
+    "weight": 2,
+    "price": 3500,
+    "description": "Najmniejsza rasa psów. Odważny, czujny i bardzo przywiązany do właściciela."
+  },
+  {
+    "id": 3,
+    "name": "Beagle",
+    "weight": 10,
+    "price": 3800,
+    "description": "Wesoły pies gończy o świetnym węchu. Towarzyski, ale bywa uparty."
+  },
+  {
+    "id": 4,
+    "name": "Owczarek niemiecki",
+    "weight": 35,
+    "price": 5000,
+    "description": "Inteligentny i lojalny pies pracujący. Często wykorzystywany w policji i jako pies stróżujący."
+  },
+  {
+    "id": 5,
+    "name": "Mops",
+    "weight": 8,
+    "price": 4200,
+    "description": "Pogodny pies do towarzystwa o charakterystycznym spłaszczonym pyszczku. Lubi spokojne życie."
+  },
+  {
+    "id": 6,
+    "name": "Yorkshire terrier",
+    "weight": 3,
+    "price": 3200,
+    "description": "Mały terier o długiej, jedwabistej sierści. Pewny siebie i energiczny."
+  },
+  {
+    "id": 7,
+    "name": "Border collie",
+    "weight": 18,
+    "price": 3600,
+    "description": "Uważany za najinteligentniejszą rasę. Potrzebuje dużo ruchu i zadań do wykonania."
+  },
+  {
+    "id": 8,
+    "name": "Maltańczyk",
+    "weight": 3.5,
+    "price": 4000,
+    "description": "Delikatny pies o białej, długiej sierści. Czuły i dobrze czuje się w mieszkaniu."
+  },
+  {
+    "id": 9,
+    "name": "Buldog francuski",
+    "weight": 11,
+    "price": 6500,
+    "description": "Krępy pies o dużych, stojących uszach. Spokojny, zabawny i przywiązany do ludzi."
+  },
+  {
+    "id": 10,
+    "name": "Jamnik",
+    "weight": 9,
+    "price": 2800,
+    "description": "Pies o długim tułowiu i krótkich łapach, wyhodowany do polowań na borsuki. Odważny i ciekawski."
+  },
+  {
+    "id": 11,
+    "name": "Golden retriever",
+    "weight": 32,
+    "price": 5200,
+    "description": "Cierpliwy i przyjazny pies o złotej sierści. Doskonały dla rodzin z dziećmi."
+  },
+  {
+    "id": 12,
+    "name": "Pomeranian",
+    "weight": 2.5,
+    "price": 6000,
+    "description": "Miniaturowy szpic o puszystej sierści. Żywiołowy i bardzo czujny."
+  },
+  {
+    "id": 13,
+    "name": "Siberian husky",
+    "weight": 23,
+    "price": 4800,
+    "description": "Pies zaprzęgowy o dużej wytrzymałości. Niezależny, towarzyski i lubi chłód."
+  },
+  {
+    "id": 14,
+    "name": "Shih tzu",
+    "weight": 5,
+    "price": 3300,
+    "description": "Pies do towarzystwa pochodzący z Tybetu. Łagodny, przyjazny i lubi pieszczoty."
+  },
+  {
+    "id": 15,
+    "name": "Cavalier King Charles spaniel",
+    "weight": 7,
+    "price": 7000,
+    "description": "Łagodny spaniel o dużych oczach. Bardzo przyjazny wobec ludzi i innych zwierząt."
+  },
+  {
+    "id": 16,
+    "name": "Dalmatyńczyk",
+    "weight": 25,
+    "price": 3900,
+    "description": "Pies o charakterystycznej białej sierści w czarne cętki. Energiczny i wytrzymały."
+  },
+  {
+    "id": 17,
+    "name": "Papillon",
+    "weight": 4,
+    "price": 4400,
+    "description": "Mały pies o uszach przypominających skrzydła motyla. Bystry i łatwy w szkoleniu."
+  },
+  {
+    "id": 18,
+    "name": "Jack Russell terrier",
+    "weight": 6,
+    "price": 2600,
+    "description": "Mały, ale bardzo energiczny terier. Potrzebuje dużo zabawy i aktywności."
+  },
+  {
+    "id": 19,
+    "name": "Berneński pies pasterski",
+    "weight": 45,
+    "price": 5800,
+    "description": "Duży, spokojny pies o trójkolorowej sierści. Łagodny i oddany rodzinie."
+  },
+  {
+    "id": 20,
+    "name": "Bichon frise",
+    "weight": 5.5,
+    "price": 3700,
+    "description": "Wesoły pies o białej, kręconej sierści. Prawie nie linieje."
+  }
+]
